@@ -15,24 +15,50 @@ This project explores a **multi-agent approach**, where different responsibiliti
 The workflow is orchestrated using **CrewAI**, while **Groq** provides fast LLM inference.
 
 ### Core Workflow
+# 🤖 Multi-Agent AI Content Generator
+
+A multi-agent AI application built with **CrewAI and Groq** for generating structured and professional technical content using AI agents.
+
+This project demonstrates how CrewAI can orchestrate AI agents and tasks to automate technical content generation using Large Language Models (LLMs).
+
+---
+
+
+## 🏗️ Architecture
 
 ```text
-User Topic
-     │
-     ▼
-  CrewAI
-     │
-     ▼
-AI Researcher
-     │
-     │ Research / Analysis
-     ▼
-Research Output
-     │
-     │ Context
-     ▼
-Technical Writer
-     │
-     │ Content Generation
-     ▼
-Professional Technical Blog
+                    ┌──────────────────────┐
+                    │      User Input      │
+                    │                      │
+                    │   Technical Topic    │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ┌──────────────────────┐
+                    │       CrewAI         │
+                    │   Agent Orchestration│
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ┌──────────────────────┐
+                    │    AI Researcher    │
+                    │                      │
+                    │ • Analyzes topic     │
+                    │ • Generates insights │
+                    │ • Structures output  │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ┌──────────────────────┐
+                    │      Groq LLM        │
+                    │                      │
+                    │  Fast LLM Inference  │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ┌──────────────────────┐
+                    │    Final Output      │
+                    │                      │
+                    │ Structured Technical │
+                    │     Explanation      │
+                    └──────────────────────┘
